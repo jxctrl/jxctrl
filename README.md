@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/jxctrl"><img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://t.me/jxctrl"><img src="https://img.shields.io/badge/telegram-%232CA5E0.svg?&style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/jxctrl/"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:jacsaidabror@gmail.com"><img src="https://img.shields.io/badge/gmail-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
@@ -59,12 +60,12 @@ goal:       Software Engineer at a top tech company
 ### 🚀 2026 Roadmap
 
 - [x] Build QuizArena frontend
-- [x] Add bilingual support
+- [x] Add bilingual support (QuizArena)
 - [ ] Learn Python properly
 - [ ] Learn SQL and databases
 - [ ] Build QuizArena backend with FastAPI
 - [ ] Deploy QuizArena with real users
-- [ ] Start CS degree in Poland
+- [ ] Start CS degree
 - [ ] Land first internship
 
 ---
@@ -73,31 +74,12 @@ goal:       Software Engineer at a top tech company
 
 
 <p align="center">
-  <a href="https://github.com/jxctrl">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jxctrl&theme=transparent" />
-  </a>
-  <a href="https://github.com/jxctrl">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=jxctrl&hide_border=true&theme=transparent&ring=c8f135&fire=c8f135&currStreakLabel=c8f135" />
-  </a>
-  <a href="https://github.com/jxctrl">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=jxctrl&theme=transparent" />
-  </a>
+  <a href="https://github.com/jxctrl"><img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jxctrl&theme=transparent"/></a>
+  <a href="https://github.com/jxctrl"><img src="https://github-readme-streak-stats.herokuapp.com/?user=jxctrl&hide_border=true&theme=transparent&ring=c8f135&fire=c8f135&currStreakLabel=c8f135"/></a>
+  <a href="https://github.com/jxctrl"><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=jxctrl&theme=transparent"/></a>
 </p>
 
 
----
-
-### 🌐 Languages
-
-![Uzbek](https://img.shields.io/badge/Uzbek-Native-c8f135?style=flat-square)
-![English](https://img.shields.io/badge/English-B2%2FC1-4a9eff?style=flat-square)
-![Russian](https://img.shields.io/badge/Russian-Basic-orange?style=flat-square)
-![Japanese](https://img.shields.io/badge/Japanese-Basic%20(anime%20arc)-ff6b9d?style=flat-square)
-
----
-
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jxctrl&color=c8f135&style=flat-square&label=profile+views"/>
-</p>
-
-<p align="center"><i>"Build something. Ship it. Improve it. Repeat."</i></p>
+</p> -->
