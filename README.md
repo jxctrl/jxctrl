@@ -1,11 +1,10 @@
 <h1 align="center">Hey, I'm Jaxx (Saidabror) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C8F135&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;CS+Student+%E2%80%94+Poland+2026;Building+QuizArena+%F0%9F%8E%AF;Learning+Python+%2B+FastAPI;Open+to+collaborate!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C8F135&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;CS+Student;Building+QuizArena+%F0%9F%8E%AF;Learning+Python+%2B+FastAPI;Open+to+collaborate!" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/jxctrl"><img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://t.me/jxctrl"><img src="https://img.shields.io/badge/telegram-%232CA5E0.svg?&style=for-the-badge&logo=telegram&logoColor=white"/></a>
   <a href="https://linkedin.com/in/jxctrl/"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:jacsaidabror@gmail.com"><img src="https://img.shields.io/badge/gmail-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -19,10 +18,8 @@
 name:       Saidabror Asronov
 alias:      jxctrl
 location:   Andijan, Uzbekistan
-status:     Final year of high school → CS degree in Poland (2026)
-focus:      Web development, learning backend, building real products
+status:     Final year of high school → CS degree
 project:    QuizArena - bilingual quiz platform for students
-goal:       Software Engineer at a top tech company
 ```
 
 ---
@@ -50,8 +47,6 @@ goal:       Software Engineer at a top tech company
 
 - Practice mode and timed competition mode
 - 6 subjects, 10 questions each, fully translated
-- Frontend complete - Python/FastAPI backend coming late 2026
-- Planned features: user accounts, leaderboard, admin panel
 
 🔗 [github.com/jxctrl/QuizArena](https://github.com/jxctrl/QuizArena)
 
@@ -63,7 +58,6 @@ goal:       Software Engineer at a top tech company
 - [x] Add bilingual support (QuizArena)
 - [ ] Learn Python properly
 - [ ] Learn SQL and databases
-- [ ] Build QuizArena backend with FastAPI
 - [ ] Deploy QuizArena with real users
 - [ ] Start CS degree
 - [ ] Land first internship
