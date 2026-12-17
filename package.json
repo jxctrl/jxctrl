@@ -1,0 +1,28 @@
+{
+  "name": "jxctrl-profile",
+  "version": "1.0.0",
+  "description": "<h1 align=\"center\">Hey, I'm Jaxx (Saidabror) <img src=\"https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif\" width=\"28px\"/></h1>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jxctrl/jxctrl.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/jxctrl/jxctrl/issues"
+  },
+  "homepage": "https://github.com/jxctrl/jxctrl#readme",
+  "private": "true",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

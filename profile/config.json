@@ -1,0 +1,123 @@
+{
+  "username": "jxctrl",
+  "name": "JXCTRL",
+  "role": "Software developer • desktop & web",
+  "location": "Andijan, Uzbekistan",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": {
+      "left": 60,
+      "top": 40,
+      "size": 320
+    }
+  },
+  "about": [
+    {
+      "message": "Corbie: C# webcam app with virtual camera output",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "QuizArena: bilingual EN/UZ quiz platform",
+      "date": "2026"
+    },
+    {
+      "message": "Stack: JavaScript, Python, C#, SQL, FastAPI",
+      "date": "2026"
+    },
+    {
+      "message": "Opened GitHub account",
+      "date": "Oct 2021"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "HTML5",
+    "CSS",
+    "Python",
+    "C#",
+    "SQL",
+    "FastAPI",
+    "Node.js",
+    "Claude Code",
+    "OpenAI",
+    "Git",
+    "GitHub",
+    "Linux",
+    "Windows",
+    "VS Code"
+  ],
+  "projects": [
+    {
+      "name": "Corbie",
+      "url": "https://github.com/jxctrl/Corbie",
+      "description": "Windows webcam app with an anime-style crow effect, live background replacement and virtual camera output.",
+      "language": "C#",
+      "tags": [
+        "windows",
+        "webcam",
+        "virtual-cam"
+      ]
+    },
+    {
+      "name": "jxctrl",
+      "url": "https://github.com/jxctrl/jxctrl",
+      "description": "This profile README, drawn as animated SVG cards built from contribution squares.",
+      "language": "JavaScript",
+      "tags": [
+        "readme",
+        "svg",
+        "actions"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Telegram",
+      "icon": "telegram",
+      "url": "https://t.me/jxctrl"
+    },
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/x.jxctrl/"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/jxctrl/"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:jacsaidabror@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}

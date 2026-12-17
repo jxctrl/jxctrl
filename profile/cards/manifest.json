@@ -1,0 +1,117 @@
+[
+ {
+  "width": "100%",
+  "items": [
+   {
+    "name": "header",
+    "alt": "Header: pixel portrait and name on a contribution grid",
+    "href": null
+   }
+  ]
+ },
+ {
+  "width": "100%",
+  "items": [
+   {
+    "name": "about",
+    "alt": "About: git log graph of what I am building and learning",
+    "href": null
+   }
+  ]
+ },
+ {
+  "width": "100%",
+  "items": [
+   {
+    "name": "stack",
+    "alt": "Tech stack tiles",
+    "href": null
+   }
+  ]
+ },
+ {
+  "width": "49.95%",
+  "items": [
+   {
+    "name": "stats",
+    "alt": "GitHub stats as block towers",
+    "href": null
+   },
+   {
+    "name": "languages",
+    "alt": "Language share grid",
+    "href": null
+   }
+  ]
+ },
+ {
+  "width": "100%",
+  "items": [
+   {
+    "name": "streak",
+    "alt": "Contribution graph and streaks",
+    "href": null
+   }
+  ]
+ },
+ {
+  "width": "100%",
+  "items": [
+   {
+    "name": "projects",
+    "alt": "Projects heading",
+    "href": null
+   }
+  ]
+ },
+ {
+  "width": "49.95%",
+  "items": [
+   {
+    "name": "project-1",
+    "alt": "Project Corbie: Windows webcam app with an anime-style crow effect, live background replacement and virtual camera output.",
+    "href": "https://github.com/jxctrl/Corbie"
+   },
+   {
+    "name": "project-2",
+    "alt": "Project jxctrl: This profile README, drawn as animated SVG cards built from contribution squares.",
+    "href": "https://github.com/jxctrl/jxctrl"
+   }
+  ]
+ },
+ {
+  "width": "24.95%",
+  "items": [
+   {
+    "name": "link-1",
+    "alt": "Telegram link",
+    "href": "https://t.me/jxctrl"
+   },
+   {
+    "name": "link-2",
+    "alt": "Instagram link",
+    "href": "https://www.instagram.com/x.jxctrl/"
+   },
+   {
+    "name": "link-3",
+    "alt": "LinkedIn link",
+    "href": "https://linkedin.com/in/jxctrl/"
+   },
+   {
+    "name": "link-4",
+    "alt": "Email link",
+    "href": "mailto:jacsaidabror@gmail.com"
+   }
+  ]
+ },
+ {
+  "width": "100%",
+  "items": [
+   {
+    "name": "footer",
+    "alt": "Footer: git push origin main, everything up-to-date",
+    "href": null
+   }
+  ]
+ }
+]

@@ -1,79 +1,23 @@
-<h1 align="center">Hey, I'm Jaxx (Saidabror) <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/></h1>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Header: pixel portrait and name on a contribution grid" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About: git log graph of what I am building and learning" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Tech stack tiles" width="100%"></picture></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C8F135&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;CS+Student;Building+QuizArena+%F0%9F%8E%AF;Learning+Python+%2B+FastAPI;Open+to+collaborate!" alt="Typing SVG" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats as block towers" width="49.95%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Language share grid" width="49.95%"></picture>
+</p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph and streaks" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" alt="Projects heading" width="100%"></picture></p>
+
+<p align="center">
+<a href="https://github.com/jxctrl/Corbie"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="Project Corbie: Windows webcam app with an anime-style crow effect, live background replacement and virtual camera output." width="49.95%"></picture></a><a href="https://github.com/jxctrl/jxctrl"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="Project jxctrl: This profile README, drawn as animated SVG cards built from contribution squares." width="49.95%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://t.me/jxctrl"><img src="https://img.shields.io/badge/telegram-%232CA5E0.svg?&style=for-the-badge&logo=telegram&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/jxctrl/"><img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:jacsaidabror@gmail.com"><img src="https://img.shields.io/badge/gmail-%23EA4335.svg?&style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://t.me/jxctrl"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="Telegram link" width="24.95%"></picture></a><a href="https://www.instagram.com/x.jxctrl/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="Instagram link" width="24.95%"></picture></a><a href="https://linkedin.com/in/jxctrl/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="LinkedIn link" width="24.95%"></picture></a><a href="mailto:jacsaidabror@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" alt="Email link" width="24.95%"></picture></a>
 </p>
 
----
-
-### 👾 About Me
-
-```yaml
-name:       Saidabror Asronov
-alias:      jxctrl
-location:   Andijan, Uzbekistan
-status:     Final year of high school → CS degree
-project:    QuizArena - bilingual quiz platform for students
-```
-
----
-
-### 🛠 Languages & Tools
-
-[![JavaScript](https://img.shields.io/badge/javascript-black?style=for-the-badge&logo=javascript)](https://github.com/jxctrl)
-[![HTML5](https://img.shields.io/badge/html5-black?style=for-the-badge&logo=html5)](https://github.com/jxctrl)
-[![CSS3](https://img.shields.io/badge/css3-black?style=for-the-badge&logo=css3)](https://github.com/jxctrl)
-[![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python)](https://github.com/jxctrl)
-[![SQL](https://img.shields.io/badge/sql-black?style=for-the-badge&logo=mysql)](https://github.com/jxctrl)
-
-[![Git](https://img.shields.io/badge/git-black?style=for-the-badge&logo=git)](https://github.com/jxctrl)
-[![Linux](https://img.shields.io/badge/linux-black?style=for-the-badge&logo=linux)](https://github.com/jxctrl)
-[![Windows](https://img.shields.io/badge/Windows-black?style=for-the-badge&logo=Windows)](https://github.com/jxctrl)
-[![VS Code](https://img.shields.io/badge/vscode-black?style=for-the-badge&logo=visualstudiocode)](https://github.com/jxctrl)
-
-> Python and SQL - currently learning. Everything else I build with daily.
-
----
-
-### 🎯 Currently Building
-
-**QuizArena** - a bilingual (English/Uzbek) quiz platform for students
-
-- Practice mode and timed competition mode
-- 6 subjects, 10 questions each, fully translated
-
-🔗 [github.com/jxctrl/QuizArena](https://github.com/jxctrl/QuizArena)
-
----
-
-### 🚀 2026 Roadmap
-
-- [x] Build QuizArena frontend
-- [x] Add bilingual support (QuizArena)
-- [ ] Learn Python properly
-- [ ] Learn SQL and databases
-- [ ] Deploy QuizArena with real users
-- [ ] Start CS degree
-- [ ] Land first internship
-
----
-
-### 📊 GitHub Stats
-
-
-<p align="center">
-  <a href="https://github.com/jxctrl"><img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jxctrl&theme=transparent"/></a>
-  <a href="https://github.com/jxctrl"><img src="https://github-readme-streak-stats.herokuapp.com/?user=jxctrl&hide_border=true&theme=transparent&ring=c8f135&fire=c8f135&currStreakLabel=c8f135"/></a>
-  <a href="https://github.com/jxctrl"><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=jxctrl&theme=transparent"/></a>
-</p>
-
-
-<!-- <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jxctrl&color=c8f135&style=flat-square&label=profile+views"/>
-</p> -->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Footer: git push origin main, everything up-to-date" width="100%"></picture></p>
